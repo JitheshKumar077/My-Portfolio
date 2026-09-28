@@ -330,6 +330,10 @@
       color: var(--accent3); border: 1px solid rgba(67,232,216,0.2);
     }
 
+    /* INTERNSHIP */
+    #internship { background: var(--surface); }
+    #internship .timeline-item p { font-size: 0.88rem; color: var(--muted); line-height: 1.7; margin-top: 0.4rem; }
+
     /* CONTACT */
     #contact {
       background: var(--surface);
@@ -395,6 +399,7 @@
       <li><a href="#about">About</a></li>
       <li><a href="#skills">Skills</a></li>
       <li><a href="#projects">Projects</a></li>
+      <li><a href="#internship">Internship</a></li>
       <li><a href="#education">Education</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
@@ -442,20 +447,20 @@
       </div>
       <div class="about-stats reveal">
         <div class="stat-card">
-          <div class="num">8.02</div>
-          <div class="label">CGPA — MCA, SJEC Mangalore</div>
+          <div class="num">79.6%</div>
+          <div class="label">MCA — SJEC Mangalore</div>
         </div>
         <div class="stat-card">
-          <div class="num">3+</div>
+          <div class="num">4+</div>
           <div class="label">Projects Built</div>
         </div>
         <div class="stat-card">
-          <div class="num">5+</div>
+          <div class="num">10+</div>
           <div class="label">Technologies Mastered</div>
         </div>
         <div class="stat-card">
-          <div class="num">2</div>
-          <div class="label">Sports — Division Level</div>
+          <div class="num">92%+</div>
+          <div class="label">AI Model Accuracy (Internship)</div>
         </div>
       </div>
     </div>
@@ -475,27 +480,43 @@
         </div>
       </div>
       <div class="skill-card reveal">
+        <div class="skill-icon">⚛️</div>
+        <h3>Frameworks & Libraries</h3>
+        <p>Crafting component-driven UIs and dynamic single-page applications with modern tooling.</p>
+        <div class="skill-tags">
+          <span class="tag">React.js</span><span class="tag">TailwindCSS</span><span class="tag">Vite</span><span class="tag">React Router DOM</span><span class="tag">Streamlit</span><span class="tag">PyTorch</span>
+        </div>
+      </div>
+      <div class="skill-card reveal">
         <div class="skill-icon">🐍</div>
         <h3>Programming Languages</h3>
-        <p>Comfortable with scripting and object-oriented programming paradigms.</p>
+        <p>Comfortable with scripting, object-oriented, and AI/ML programming paradigms.</p>
         <div class="skill-tags">
-          <span class="tag">Python</span><span class="tag">Java</span><span class="tag">PHP</span>
+          <span class="tag">Python</span><span class="tag">Java</span><span class="tag">JavaScript</span>
         </div>
       </div>
       <div class="skill-card reveal">
         <div class="skill-icon">🗄️</div>
         <h3>Database</h3>
-        <p>Designing schemas, writing optimized queries, and managing relational data.</p>
+        <p>Designing schemas, writing optimized queries, and managing relational and cloud data.</p>
         <div class="skill-tags">
-          <span class="tag">MySQL</span>
+          <span class="tag">MySQL</span><span class="tag">Firebase Firestore</span>
         </div>
       </div>
       <div class="skill-card reveal">
         <div class="skill-icon">🛠️</div>
         <h3>Dev Tools</h3>
-        <p>Efficient version control and modern development environment workflows.</p>
+        <p>Efficient version control, cloud services, and modern development environment workflows.</p>
         <div class="skill-tags">
-          <span class="tag">Git</span><span class="tag">GitHub</span><span class="tag">VS Code</span>
+          <span class="tag">Git</span><span class="tag">GitHub</span><span class="tag">VS Code</span><span class="tag">Firebase</span>
+        </div>
+      </div>
+      <div class="skill-card reveal">
+        <div class="skill-icon">🔌</div>
+        <h3>APIs & Services</h3>
+        <p>Integrating third-party AI and mapping APIs to power intelligent web applications.</p>
+        <div class="skill-tags">
+          <span class="tag">OpenRouter AI API</span><span class="tag">Groq API</span><span class="tag">Google Maps API</span><span class="tag">REST APIs</span>
         </div>
       </div>
       <div class="skill-card reveal">
@@ -503,15 +524,7 @@
         <h3>Soft Skills</h3>
         <p>Thriving in collaborative, fast-paced environments with clear communication.</p>
         <div class="skill-tags">
-          <span class="tag">Leadership</span><span class="tag">Teamwork</span><span class="tag">Problem Solving</span>
-        </div>
-      </div>
-      <div class="skill-card reveal">
-        <div class="skill-icon">🏗️</div>
-        <h3>Server & Deployment</h3>
-        <p>Deploying and configuring web applications on server environments.</p>
-        <div class="skill-tags">
-          <span class="tag">Apache</span><span class="tag">REST APIs</span>
+          <span class="tag">Leadership</span><span class="tag">Teamwork</span><span class="tag">Problem Solving</span><span class="tag">Communication</span>
         </div>
       </div>
     </div>
@@ -525,9 +538,38 @@
 
       <div class="project-card p1 reveal">
         <div class="project-num">PROJECT 01</div>
+        <h3>AI Trip Planner</h3>
+        <p>
+          A full-stack AI-powered travel planning web app that generates personalized day-by-day itineraries based on user preferences, budget, and interests. Features glassmorphism UI, dark mode, Google Maps links, and trip management with save, view, duplicate, and delete via localStorage.
+        </p>
+        <div class="project-tech">
+          <span class="tech-tag">React.js</span>
+          <span class="tech-tag">Vite</span>
+          <span class="tech-tag">TailwindCSS</span>
+          <span class="tech-tag">OpenRouter AI API</span>
+          <span class="tech-tag">React Router DOM</span>
+        </div>
+      </div>
+
+      <div class="project-card p2 reveal">
+        <div class="project-num">PROJECT 02</div>
+        <h3>Currency Converter</h3>
+        <p>
+          A real-time currency converter with live exchange rates via public API, dynamic country flag updates that auto-select based on currency, and a clean mobile-first UI with optimized DOM manipulation for seamless conversions.
+        </p>
+        <div class="project-tech">
+          <span class="tech-tag">HTML</span>
+          <span class="tech-tag">CSS</span>
+          <span class="tech-tag">JavaScript</span>
+          <span class="tech-tag">REST API</span>
+        </div>
+      </div>
+
+      <div class="project-card p3 reveal">
+        <div class="project-num">PROJECT 03</div>
         <h3>Online Voting System</h3>
         <p>
-          A secure, full-stack online voting platform with user authentication, session management, and real-time result processing. Deployed on Apache with encrypted vote data.
+          A secure, full-stack online voting platform with user authentication, session management, and real-time result processing. Deployed on Apache with encrypted vote data ensuring ballot integrity.
         </p>
         <div class="project-tech">
           <span class="tech-tag">PHP</span>
@@ -538,33 +580,29 @@
         </div>
       </div>
 
-      <div class="project-card p2 reveal">
-        <div class="project-num">PROJECT 02</div>
-        <h3>E-Commerce Website</h3>
-        <p>
-          A fully responsive e-commerce interface with product listings, shopping cart, and dynamic price calculation — optimized for both mobile and desktop experiences.
-        </p>
-        <div class="project-tech">
-          <span class="tech-tag">HTML</span>
-          <span class="tech-tag">CSS</span>
-          <span class="tech-tag">JavaScript</span>
+    </div>
+  </section>
+
+  <!-- INTERNSHIP -->
+  <section id="internship">
+    <div class="section-label">Experience</div>
+    <div class="section-title">My <em>Internship</em></div>
+    <div class="timeline reveal">
+      <div class="timeline-item">
+        <div class="timeline-year">2025 · ComedKares Innovation Hub, Mangaluru</div>
+        <h3>AI/ML Intern — Data Science & AI/ML Using Python</h3>
+        <p>Built an end-to-end Plant Leaf Disease Detection web app using Python, PyTorch, Streamlit and EfficientNet-B0, trained on the PlantVillage dataset with 54,306 images across 38 classes, achieving 92%+ test accuracy.</p>
+        <p style="margin-top:0.6rem">Developed a JSON-based treatment recommendation module and integrated Groq API (LLaMA 3.3 70B) for an AI chatbot supporting real-time farmer queries on dosage, safety, and disease treatment.</p>
+        <p style="margin-top:0.6rem">Completed the full SDLC — requirement analysis, system design, UML, unit/integration/system testing with 70 test cases and 100% pass rate, deployed via Streamlit.</p>
+        <div style="display:flex;flex-wrap:wrap;gap:0.5rem;margin-top:1rem;">
+          <span class="timeline-grade">Python</span>
+          <span class="timeline-grade">PyTorch</span>
+          <span class="timeline-grade">Streamlit</span>
+          <span class="timeline-grade">Groq API</span>
+          <span class="timeline-grade">EfficientNet-B0</span>
+          <span class="timeline-grade">92%+ Accuracy</span>
         </div>
       </div>
-
-      <div class="project-card p3 reveal">
-        <div class="project-num">PROJECT 03</div>
-        <h3>Currency Converter</h3>
-        <p>
-          A real-time currency converter with live exchange rates via public API, dynamic country flag updates, and a clean mobile-first UI with optimized DOM manipulation.
-        </p>
-        <div class="project-tech">
-          <span class="tech-tag">HTML</span>
-          <span class="tech-tag">CSS</span>
-          <span class="tech-tag">JavaScript</span>
-          <span class="tech-tag">REST API</span>
-        </div>
-      </div>
-
     </div>
   </section>
 
@@ -574,16 +612,16 @@
     <div class="section-title">My <em>Education</em></div>
     <div class="timeline reveal">
       <div class="timeline-item">
-        <div class="timeline-year">2024 – Present</div>
+        <div class="timeline-year">2024 – 2026</div>
         <h3>Master of Computer Applications (MCA)</h3>
         <p>St. Joseph Engineering College, Mangalore</p>
-        <span class="timeline-grade">8.02 CGPA</span>
+        <span class="timeline-grade">79.60%</span>
       </div>
       <div class="timeline-item">
         <div class="timeline-year">2024</div>
         <h3>Bachelor of Computer Application (BCA)</h3>
         <p>Vivekananda Degree College, Puttur</p>
-        <span class="timeline-grade">77.33%</span>
+        <span class="timeline-grade">80.20%</span>
       </div>
       <div class="timeline-item">
         <div class="timeline-year">2021</div>
